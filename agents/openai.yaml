@@ -1,0 +1,5 @@
+interface:
+  display_name: "Orca Subchat"
+  short_description: "Coordinate implementation and review across Codex chats."
+policy:
+  allow_implicit_invocation: false
